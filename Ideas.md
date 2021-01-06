@@ -13,6 +13,7 @@ Make it easy for user to KNOW and REDUCE FRICTION by configuring your config com
 - Confirmm emails
 
 
+Settings Filtering
 
 
 
