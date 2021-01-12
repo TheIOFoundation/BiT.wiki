@@ -27,6 +27,7 @@
 [Principles]: https://github.com/TheIOFoundation/TIOF/TIOF-Principles
 [Events]: https://github.com/TheIOFoundation/BiT/wiki/Events
 [UNGPBusinessandHumanRights]: https://github.com/TheIOFoundation/BiT/wiki/UNGP-Business-and-Human-Rights
+[BHRinTech]: https://github.com/TheIOFoundation/BiT/wiki/BHR-in-Tech
 [Roadmap]: https://github.com/TheIOFoundation/BiT/wiki/Roadmap
 [FAQ]: https://github.com/TheIOFoundation/BiT/wiki/FAQ
 
